@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Event Registration</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-white flex items-center justify-center min-h-screen px-4">
+
+  <div class="bg-gray-900 w-full max-w-lg rounded-2xl shadow-2xl p-8">
+
+    <h2 class="text-3xl font-bold text-center mb-6 text-indigo-400">
+      Event Registration
+    </h2>
+
+    <form class="space-y-4">
+
+      <div>
+        <label class="text-sm text-gray-400">Full Name</label>
+        <input type="text" required
+          class="w-full mt-1 p-3 rounded-xl bg-gray-800 border border-gray-700 focus:outline-none focus:border-indigo-500"/>
+      </div>
+
+      <div>
+        <label class="text-sm text-gray-400">Email Address</label>
+        <input type="email" required
+          class="w-full mt-1 p-3 rounded-xl bg-gray-800 border border-gray-700 focus:outline-none focus:border-indigo-500"/>
+      </div>
+
+      <div>
+        <label class="text-sm text-gray-400">Phone Number</label>
+        <input type="tel" required
+          class="w-full mt-1 p-3 rounded-xl bg-gray-800 border border-gray-700 focus:outline-none focus:border-indigo-500"/>
+      </div>
+
+      <div>
+        <label class="text-sm text-gray-400">Department</label>
+        <select
+          class="w-full mt-1 p-3 rounded-xl bg-gray-800 border border-gray-700 focus:outline-none focus:border-indigo-500">
+          <option>Computer Science</option>
+          <option>Engineering</option>
+          <option>Commerce</option>
+          <option>Arts</option>
+        </select>
+      </div>
+
+      <button type="submit"
+        class="w-full bg-indigo-500 hover:bg-indigo-600 py-3 rounded-xl font-semibold shadow-lg">
+        Submit Registration
+      </button>
+
+    </form>
+
+    <div class="text-center mt-6">
+      <a href="event-landing.html" class="text-indigo-400 hover:underline text-sm">
+        ← Back to Home
+      </a>
+    </div>
+
+  </div>
+
+</body>
+</html>

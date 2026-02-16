@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>College Fest 2026</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+
+<body class="bg-gray-950 text-white">
+
+  <!-- Navbar -->
+  <header class="fixed w-full bg-gray-900/80 backdrop-blur z-50">
+    <nav class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-xl font-bold text-indigo-400">CollegeFest</h1>
+      <div class="space-x-6 hidden md:flex">
+        <a href="#about" class="hover:text-indigo-400">About</a>
+        <a href="#schedule" class="hover:text-indigo-400">Schedule</a>
+        <a href="#highlights" class="hover:text-indigo-400">Highlights</a>
+        <a href="#register" class="hover:text-indigo-400">Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      
+      <!-- Left -->
+      <div>
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-4">
+          College Fest <span class="text-indigo-400">2026</span>
+        </h2>
+        <p class="text-gray-400 text-lg mb-6">
+          Join us for an unforgettable experience filled with innovation,
+          creativity, competitions, and fun!
+        </p>
+
+        <div class="flex flex-wrap gap-4 text-sm text-gray-300 mb-6">
+          <span class="bg-gray-900 px-4 py-2 rounded-xl">📅 March 15, 2026</span>
+          <span class="bg-gray-900 px-4 py-2 rounded-xl">📍 Campus Auditorium</span>
+        </div>
+
+        <a href="#register"
+           class="bg-indigo-500 hover:bg-indigo-600 px-6 py-3 rounded-xl font-semibold shadow-lg">
+          Register Now
+        </a>
+      </div>
+
+      <!-- Right -->
+      <div class="flex justify-center">
+        <img src="https://via.placeholder.com/400"
+             alt="Event Banner"
+             class="rounded-2xl shadow-2xl border border-gray-800"/>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Event -->
+  <section id="about" class="py-20 bg-gray-900 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-6 text-indigo-400">About The Event</h3>
+      <p class="text-gray-400 leading-relaxed">
+        College Fest 2026 is our annual celebration bringing together students
+        from various disciplines. The event features technical competitions,
+        cultural performances, workshops, networking opportunities, and
+        entertainment activities designed to inspire and engage participants.
+      </p>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" class="py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <h3 class="text-3xl font-bold text-center mb-12 text-indigo-400">
+        Event Schedule
+      </h3>
+
+      <div class="space-y-6">
+
+        <div class="bg-gray-900 p-5 rounded-2xl shadow">
+          <h4 class="text-lg font-semibold">🎤 Opening Ceremony</h4>
+          <p class="text-gray-400 text-sm">10:00 AM – 11:00 AM</p>
+        </div>
+
+        <div class="bg-gray-900 p-5 rounded-2xl shadow">
+          <h4 class="text-lg font-semibold">💡 Technical Competitions</h4>
+          <p class="text-gray-400 text-sm">11:30 AM – 2:00 PM</p>
+        </div>
+
+        <div class="bg-gray-900 p-5 rounded-2xl shadow">
+          <h4 class="text-lg font-semibold">🎶 Cultural Performances</h4>
+          <p class="text-gray-400 text-sm">3:00 PM – 6:00 PM</p>
+        </div>
+
+        <div class="bg-gray-900 p-5 rounded-2xl shadow">
+          <h4 class="text-lg font-semibold">🏆 Prize Distribution</h4>
+          <p class="text-gray-400 text-sm">6:30 PM – 7:30 PM</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section id="highlights" class="py-20 bg-gray-900 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="text-3xl font-bold text-center mb-12 text-indigo-400">
+        Event Highlights
+      </h3>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <div class="bg-gray-950 p-6 rounded-2xl shadow-lg">
+          <h4 class="text-xl font-semibold mb-2">🚀 Innovation</h4>
+          <p class="text-gray-400 text-sm">
+            Showcasing creative student projects and ideas.
+          </p>
+        </div>
+
+        <div class="bg-gray-950 p-6 rounded-2xl shadow-lg">
+          <h4 class="text-xl font-semibold mb-2">🎭 Entertainment</h4>
+          <p class="text-gray-400 text-sm">
+            Music, dance, drama, and exciting performances.
+          </p>
+        </div>
+
+        <div class="bg-gray-950 p-6 rounded-2xl shadow-lg">
+          <h4 class="text-xl font-semibold mb-2">🤝 Networking</h4>
+          <p class="text-gray-400 text-sm">
+            Connect with peers, mentors, and professionals.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Register CTA -->
+  <section id="register" class="py-20 px-6">
+    <div class="max-w-3xl mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-6 text-indigo-400">Register Now</h3>
+      <p class="text-gray-400 mb-8">
+        Don’t miss out on the most exciting event of the year!
+      </p>
+
+      <a href="signup.html"
+   class="bg-indigo-500 hover:bg-indigo-600 px-8 py-3 rounded-xl font-semibold shadow-lg inline-block">
+  Sign Up
+</a>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-gray-500 text-sm">
+    © 2026 College Fest. All rights reserved.
+  </footer>
+
+</body>
+</html>
